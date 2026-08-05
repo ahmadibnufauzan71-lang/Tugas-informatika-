@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Informatika - Komponen & Perakitan Komputer</title>
+    <style>
+        /* Gaya Tampilan (CSS) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            color: #bdc3c7;
+            font-size: 0.95rem;
+        }
+        .identity-box {
+            background-color: #1abc9c;
+            color: white;
+            padding: 10px 15px;
+            margin-top: 15px;
+            border-radius: 6px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav {
+            background: #34495e;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #1abc9c;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .grid-komponen {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #fff;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        .card-content h3 {
+            color: #e67e22;
+            margin-bottom: 8px;
+        }
+        ol {
+            margin-left: 20px;
+        }
+        ol li {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+            font-size: 0.8rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Modul Komponen & Perakitan Komputer</h1>
+        <p>Tugas Mata Pelajaran Informatika</p>
+        
+        <div class="identity-box">
+            Nama: Ahmad Ibnu Fauzan &nbsp;|&nbsp; Kelas: 04 &nbsp;|&nbsp; No: X/10
+        </div>
+    </header>
+
+    <nav>
+        <a href="#komponen">Komponen</a>
+        <a href="#perakitan">Langkah Perakitan</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="komponen">
+            <h2>1. Komponen Utama Komputer</h2>
+            <div class="grid-komponen">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=400" alt="Processor CPU">
+                    <div class="card-content">
+                        <h3>Processor (CPU)</h3>
+                        <p>Otak dari komputer yang berfungsi untuk memproses data dan menjalankan perintah sistem.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?w=400" alt="Motherboard">
+                    <div class="card-content">
+                        <h3>Motherboard</h3>
+                        <p>Papan sirkuit utama tempat menghubungkan seluruh komponen komputer satu sama lain.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1541029071515-84cc54f84dc5?w=400" alt="RAM Memory">
+                    <div class="card-content">
+                        <h3>RAM (Memory)</h3>
+                        <p>Memori penyimpanan sementara yang digunakan saat komputer sedang dinyalakan dan beroperasi.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=400" alt="Storage SSD/HDD">
+                    <div class="card-content">
+                        <h3>Storage (SSD/HDD)</h3>
+                        <p>Media penyimpanan permanen untuk menyimpan sistem operasi, aplikasi, dan file pengguna.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=400" alt="Power Supply">
+                    <div class="card-content">
+                        <h3>Power Supply (PSU)</h3>
+                        <p>Penyuplai arus listrik ke seluruh perangkat keras internal komputer.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400" alt="VGA Card">
+                    <div class="card-content">
+                        <h3>VGA Card (GPU)</h3>
+                        <p>Komponen yang mengolah dan menampilkan sinyal grafis/gambar ke layar monitor.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="perakitan">
+            <h2>2. Langkah-Langkah Perakitan Komputer</h2>
+            <ol>
+                <li><strong>Memasang Processor ke Motherboard:</strong> Buka tuas soket CPU pada motherboard, pasang processor sesuai petunjuk arah/segitiga di sudutnya, lalu kunci kembali.</li>
+                <li><strong>Memasang HSF (Heatsink/Fan):</strong> Berikan <em>thermal paste</em> secukupnya di atas CPU, lalu pasang pendingin (cooler) di atasnya dan kencangkan.</li>
+                <li><strong>Memasang RAM:</strong> Buka pengunci slot RAM, posisikan lekukan RAM secara presisi, lalu tekan hingga terdengar bunyi "klik".</li>
+                <li><strong>Memasang Power Supply (PSU):</strong> Posisikan PSU pada casing komputer, lalu kencangkan baut-bautnya.</li>
+                <li><strong>Memasang Motherboard ke Casing:</strong> Letakkan motherboard ke dalam casing secara perlahan lalu sejajarkan dengan baut dudukan (standoff) dan kencangkan bautnya.</li>
+                <li><strong>Memasang Storage (SSD/HDD):</strong> Masukkan SSD/HDD ke dalam <em>bay</em> yang tersedia pada casing, kencangkan baut atau kunci slide-nya.</li>
+                <li><strong>Memasang Kabel Sistem:</strong> Hubungkan kabel Power 24-pin motherboard, kabel CPU 8-pin, kabel SATA, serta kabel <em>front panel</em> (tombol power, reset, USB, dan Audio).</li>
+                <li><strong>Pengujian (POST Test):</strong> Sambungkan kabel daya ke PSU dan layar monitor, lalu tekan tombol power untuk memastikan semua komponen berjalan dengan baik.</li>
+            </ol>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Ahmad Ibnu Fauzan | Tugas Informatika Sekolah</p>
+    </footer>
+
+</body>
+</html>
